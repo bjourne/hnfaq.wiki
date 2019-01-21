@@ -4,7 +4,7 @@ This wiki is for questions that gets asked over and over again.
 
 ## Business & Economy
 
-### What software do you actually pay for?
+### What software do you actually pay for? (2019)
 burtonator [writes](https://news.ycombinator.com/item?id=18943777):
 
 > This community is interesting and we all use a bunch of Open Source and free software but I'm curious to see what apps you actually pay for.
@@ -35,7 +35,7 @@ Desktop subscription based: Devexpress Winforms and ASP.net component suite (bes
 
 ## Maths
 
-### What are the best textbooks for high school level math?
+### What are the best textbooks for high school level math? (2019)
 jamestimmins [writes](https://news.ycombinator.com/item?id=18943606):
 
 > I'm curious if anyone is aware of good textbooks for self learning high school maths, algebra two specifically. Khan Academy is good but I particularly like going through physical books.
@@ -58,3 +58,12 @@ eu90h recommends _Basic Mathematics_ by Serge Lang to be particularly useful for
 > Greatly appreciate any input, corrections, insights, or comments!
 
 It depends.
+
+## Psychology & Relationships
+
+### How to deal with internet addiction?
+danr4 asks:
+> I find it hard to keep off from mindlessly browsing the web because I'm so dependent on it as a web developer.
+It's become second nature to Ctrl+T and 'fa' for facebook, 'news' for HackerNews, 'red' for reddit, etc. that I barely notice I'm doing it.
+>
+> I also regularly stay up another hour instead of going to sleep, "to catch up" on things that really don't matter or I can view tomorrow.
