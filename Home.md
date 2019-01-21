@@ -58,7 +58,7 @@ Pamar writes:
 > 
 > Can anybody suggest a book or website(s) that could help me getting acquainted with this? More in-depth resources could also be useful, later, but now I really need a crash-course on the subject.
 
-<table><tr><td>test</td></table>
+<table><thead><tr><th>Date</th><th>Asker</th><th>Points/Comments</th><tr></thead><tbody><tr><td>test</td></tr></tbody></table>
 
 ### How many developers should you have before you switch to micro services?
 
