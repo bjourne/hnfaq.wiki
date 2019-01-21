@@ -56,8 +56,20 @@ This page is for recommended IRC channels.
 
 <tr>
 <td>freenode</td>
+<td>#lesswrong</td>
+<td>Tenoke</td>
+</tr>
+
+<tr>
+<td>freenode</td>
 <td>#nimrod</td>
 <td>girvo</td>
+</tr>
+
+<tr>
+<td>freenode</td>
+<td>#postgresql</td>
+<td>chris11, davidw, drob, jokoon, spacemanmatt</td>
 </tr>
 
 <tr>
