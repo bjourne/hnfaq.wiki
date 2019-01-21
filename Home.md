@@ -2,6 +2,10 @@
 
 This wiki is for questions that gets asked over and over again.
 
+## Book recommendations
+See the following pages:
+[[what ever]]
+
 ## Business & Economy
 
 ### What software do you actually pay for? (2019)
