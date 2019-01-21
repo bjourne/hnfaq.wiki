@@ -62,6 +62,12 @@ eu90h recommends _Basic Mathematics_ by Serge Lang to be particularly useful for
 >
 > Greatly appreciate any input, corrections, insights, or comments!
 
+More questions about scaling and micro services:
+
+* 2018, 21 points, 7 comments, stephenheron, [At what size do Microservices make sense?](https://news.ycombinator.com/item?id=17585936)
+
+***
+
 It depends.
 
 ### What is your favourite tech talk? (2018)
