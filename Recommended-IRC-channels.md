@@ -14,6 +14,13 @@ This page is for recommended IRC channels.
 <td>125/93</td>
 <td><a href = "https://news.ycombinator.com/item?id=7161236">Best IRC channels?</a></td>
 </tr>
+<tr>
+<td>2019-01-21</td>
+<td>Tomte</td>
+<td>?/?</td>
+<td><a href = "https://news.ycombinator.com/item?id=18962792">What are nice, drama-free and informative IRC channels?</a></td>
+</tr>
+
 </tbody>
 </table>
 
