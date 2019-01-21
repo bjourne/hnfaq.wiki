@@ -1,6 +1,6 @@
 # Hacker News Frequently Asked Questions
 
-This wiki is for questions that gets asked over and over again.
+This wiki is for questions that gets asked over and over again. This is not a definite FAQ, just stuff...
 
 ## Recommendations
 This category is for recommendations of books, podcasts, talks, etc.
