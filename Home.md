@@ -13,6 +13,26 @@ stevenaleach writes:
 
 > It's been more than a decade since I paid for any software, Mathlab for Linux. It was a requirement for a class I was taking - Ironically, I never did have to use it. Octave proved more than adequate. Before that... well... I think the only other software I ever paid for was a shareware game (Commander Keen) when I was a kid in the early 90's.
 
+kevinherron has a long list of software which he has happily paid for:
+
+> MacOS (kinda, it’s free, but the hardware isn’t...)
+> IntelliJ IDEA
+> Sublime Text 3
+> Microsoft Office
+> JProfiler
+> VMWare Workstation
+> Postbox Email
+> Little Snitch
+> 1Password
+> Dropbox
+
+DarrenZ pays about £1000/year for subscription-based software:
+
+> Desktop one off purchases: Clients for MySQL and SQLite (prettier and easier to use than free alternatives). Snagit for screenshots
+Desktop subscription based: Devexpress Winforms and ASP.net component suite (best Windows component suite on the market - leaves free alternatives in the dust). Add in Express components for building office add-ins (could not build my core product without it)
+>
+> Both of these combined cost me about €1,000 a year. Well worth it too as they make my software far superior to all the competition that use free components.
+
 ## Maths
 
 ### What are the best textbooks for high school level math?
