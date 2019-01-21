@@ -16,6 +16,23 @@ More tech-talk related questions:
 * 2013 [What's the best technical talk you've heard?](https://news.ycombinator.com/item?id=5511466)
 
 ***
+
+<table>
+<thead>
+<tr>
+<th>Talk</th>
+<th>Recommended by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+[Gerry Sussman, We Really Don't Know How to Compute](https://www.youtube.com/watch?v=O3tVctB_VSU)
+</td>
+<td>nordsieck</td>
+</tr>
+</tbody>
+
 nordsieck lists:
 
 > We Really Don't Know How to Compute: Gerry Sussman - https://www.youtube.com/watch?v=O3tVctB_VSU
