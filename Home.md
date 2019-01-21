@@ -14,6 +14,9 @@ This category is for recommendations of books, podcasts, talks, etc.
 ### Talks and speeches
 * [[Recommended talks: Tech]]
 
+### Miscellaneous
+* [[Recommended IRC channels]]
+
 ## Business & Economy
 
 ### What software do you actually pay for? (2019)
