@@ -68,7 +68,7 @@ ratpik [asks](https://news.ycombinator.com/item?id=16838460):
 nordsieck lists:
 
 > We Really Don't Know How to Compute: Gerry Sussman - https://www.youtube.com/watch?v=O3tVctB_VSU
-Zebras All the Way Down: Bryan Cantrill - https://www.youtube.com/watch?v=fE2KDzZaxvE
+> Zebras All the Way Down: Bryan Cantrill - https://www.youtube.com/watch?v=fE2KDzZaxvE
 > Jonathan Blow on Deep Work: Jonathan Blow - https://www.youtube.com/watch?v=4Ej_3NKA3pk
 > Simple Made Easy: Rich Hickey - https://www.infoq.com/presentations/Simple-Made-Easy
 > Effective Programs - 10 Years of Clojure: Rich Hickey - https://www.youtube.com/watch?v=2V1FtfBDsLU&t=845s
