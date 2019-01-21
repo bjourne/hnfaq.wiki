@@ -54,14 +54,22 @@ More tech-talk related questions:
 </td>
 <td>nordsieck</td>
 </tr>
+<tr>
+<td>Rich Hickey</td>
+<td>
+<a href = "https://www.youtube.com/watch?v=2V1FtfBDsLU&t=845s">Effective Programs - 10 Years of Clojure</a>
+</td>
+<td>nordsieck</td>
+</tr>
+<tr>
+<td>Scott Meyers</td>
+<td>
+<a href = "https://www.youtube.com/watch?v=KAWA1DuvCnQ">The Last Thing D Needs</a>
+</td>
+<td>nordsieck</td>
+</tr>
 </tbody>
 </table>
-
-nordsieck lists:
-
-> 
-> Effective Programs - 10 Years of Clojure: Rich Hickey - https://www.youtube.com/watch?v=2V1FtfBDsLU&t=845s
-> The Last Thing D Needs: Scott Meyers - https://www.youtube.com/watch?v=KAWA1DuvCnQ
 
 Rich Hickey is very popular. Several readers link to his tech talks: https://www.youtube.com/watch?v=rI8tNMsozo0, https://changelog.com/posts/rich-hickeys-greatest-hits, https://github.com/tallesl/Rich-Hickey-fanclub, ...
 
