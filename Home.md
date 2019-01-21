@@ -66,10 +66,14 @@ ratpik [asks](https://news.ycombinator.com/item?id=16838460):
 
 More tech-talk related questions: 
 
+* 2019 [What tech talk does everyone need to see?](https://news.ycombinator.com/item?id=18837550)
 * 2018 [What are some of the best technical talks you've heard?](https://news.ycombinator.com/item?id=18217762)
 * 2018 [What's your favorite tech talk?](https://news.ycombinator.com/item?id=16482650)
 * 2017 [What's your favorite tech talk from 2017?](https://news.ycombinator.com/item?id=15926973)
 * 2016 [What's your favorite tech talk?](https://news.ycombinator.com/item?id=12637239)
+* 2016 [Ask HN: Best (Tech) talks from 2015](https://news.ycombinator.com/item?id=10943781)
+* 2014 [What's the best technical talk you've heard?](https://news.ycombinator.com/item?id=7421948)
+* 2013 [What's the best technical talk you've heard?](https://news.ycombinator.com/item?id=5511466)
 
 ***
 nordsieck lists:
