@@ -12,7 +12,7 @@ This category is for recommendations of books, podcasts, talks, etc.
 * [[Recommended books: Technical]]
 
 ### Talks and speeches
-[[Recommended talks: Tech]]
+* [[Recommended talks: Tech]]
 
 ## Business & Economy
 
