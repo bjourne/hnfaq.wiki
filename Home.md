@@ -82,6 +82,10 @@ btown recommends:
 >
 > Honorable mention: https://www.destroyallsoftware.com/talks/wat
 
+rdoherty a talk about JavaScript:
+
+> The Birth & Death of JavaScript https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript
+
 
 
 
