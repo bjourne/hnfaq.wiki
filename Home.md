@@ -6,11 +6,13 @@ This wiki is for questions that gets asked over and over again.
 This category is for recommendations of books, podcasts, talks, etc.
 
 ### Books
-See the following pages:
 * [[Recommended books: General]]
 * [[Recommended books: Machine learning and AI]]
 * [[Recommended books: Mathematics]]
 * [[Recommended books: Technical]]
+
+### Talks and speeches
+[[Recommended talks: Tech]]
 
 ## Business & Economy
 
