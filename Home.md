@@ -136,7 +136,7 @@ DoreenMichele likens internet addiction with zoning out in front of the TV:
 
 ### Immigration and emigration
 
-#### Moving to the Bay area
+#### Moving to and living in the Bay area
 
 <table>
 <thead>
@@ -182,6 +182,14 @@ DoreenMichele likens internet addiction with zoning out in front of the TV:
 <td>32/52</td>
 <td><a href = "https://news.ycombinator.com/item?id=15019851">Ask HN: Potentially Moving to SF / SV with a Family</a></td>
 </tr>
+
+<tr>
+<td>2009-05-03</td>
+<td>mannicken</td>
+<td>45/77</td>
+<td><a href = "https://news.ycombinator.com/item?id=590922">Any tips for living cheaply in SF?</a></td>
+</tr>
+
 
 
 </tbody>
