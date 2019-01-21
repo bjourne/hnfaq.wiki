@@ -69,6 +69,12 @@ Use this category when no other fits.
 <td>134/89</td>
 <td><a href="https://news.ycombinator.com/item?id=17909694">What are your favorite non-fiction books of all time?</a></td>
 </tr>
+<tr>
+<td>???, 2018</td>
+<td>cozy101</td>
+<td>259/220</td>
+<td><a href="https://news.ycombinator.com/item?id=17980964">What was the one book that you read and it actually changed your life?</a></td>
+</tr>
 </tbody>
 </table>
 
