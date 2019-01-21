@@ -48,6 +48,12 @@ eu90h recommends _Basic Mathematics_ by Serge Lang to be particularly useful for
 <td><a href = "https://news.ycombinator.com/item?id=18425031">Book which comprehensively covers probability theory?</a></td>
 </tr>
 
+<tr>
+<td>2015-11-16</td>
+<td>sharmi</td>
+<td>28/12</td>
+<td><a href = "https://news.ycombinator.com/item?id=10572982">What is the best book to learn probability through self study?</a></td>
+</tr>
 
 
 </tbody>
