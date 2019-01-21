@@ -83,6 +83,22 @@ Desktop subscription based: Devexpress Winforms and ASP.net component suite (bes
 <td><a href = "https://news.ycombinator.com/item?id=16562173">How to self-learn math?</a></td>
 </tr>
 
+<tr>
+<td>2008-09-07</td>
+<td>ryanwaggoner</td>
+<td>40/38</td>
+<td><a href = "https://news.ycombinator.com/item?id=297289">Recommended path for self-study math and CS?</a></td>
+</tr>
+
+<tr>
+<td>2018-??-??</td>
+<td>dorchadas</td>
+<td>15/7</td>
+<td><a href = "https://news.ycombinator.com/item?id=18317868">How to learn advanced maths</a></td>
+</tr>
+
+
+
 
 </tbody>
 </table>
