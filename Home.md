@@ -160,5 +160,12 @@ DoreenMichele likens internet addiction with zoning out in front of the TV:
 <td><a href = "https://news.ycombinator.com/item?id=18796671">Is moving to SV/SF Bay Area still worth it?</a></td>
 </tr>
 
+<tr>
+<td>2011-05-02</td>
+<td>AlphaEvolve</td>
+<td>1/1</td>
+<td><a href = "https://news.ycombinator.com/item?id=2506961">Moving to the Bay area from SoCal</a></td>
+</tr>
+
 </tbody>
 </thead>
