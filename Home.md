@@ -19,6 +19,8 @@ This category is for recommendations of books, podcasts, talks, etc.
 
 ## Business & Economy
 
+### Salary negotiation
+
 ### What software do you actually pay for? (2019)
 burtonator [writes](https://news.ycombinator.com/item?id=18943777):
 
