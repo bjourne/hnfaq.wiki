@@ -10,5 +10,7 @@ This wiki is for questions that gets asked over and over again.
 > So, feel free to provide any commentary but, if you've worked on a team that switched to microservices I would appreciate it greatly if you could tell me: - how many people worked on the back-end simultaneously when you made the switch - your feelings about it at the time - amount of time passed since then - how many people work on the back-end simultaneously now - how you feel about it now
 >
 > I want to see if there are any trends. I'm expecting that anyone who tried it with a team of 5 had a hard time and anyone that tried with 50 had a good time but I'm curious to see if there's a clear cut off which dictates that "if you try micro-services while your team only has x team members you can't hope to have a positive experience with it" and what x approximates to.
+>
+> Greatly appreciate any input, corrections, insights, or comments!
 
 It depends.
