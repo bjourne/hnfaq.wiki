@@ -76,6 +76,14 @@ Desktop subscription based: Devexpress Winforms and ASP.net component suite (bes
 <td><a href = "https://news.ycombinator.com/item?id=18939913">How to self-study mathematics from the undergrad through graduate level?</a></td>
 </tr>
 
+<tr>
+<td>2018-??-??</td>
+<td>sidyapa</td>
+<td>618/211</td>
+<td><a href = "https://news.ycombinator.com/item?id=16562173">How to self-learn math?</a></td>
+</tr>
+
+
 </tbody>
 </table>
 
