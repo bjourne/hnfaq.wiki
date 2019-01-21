@@ -8,6 +8,11 @@ This wiki is for questions that gets asked over and over again.
 burtonator [writes](https://news.ycombinator.com/item?id=18943777):
 
 > This community is interesting and we all use a bunch of Open Source and free software but I'm curious to see what apps you actually pay for.
+
+More questions about paying for software:
+
+* 2015, 13 comments, [Ask HN: What services and software do you pay for?](https://news.ycombinator.com/item?id=8932731)
+
 ***
 stevenaleach writes:
 
