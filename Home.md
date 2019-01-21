@@ -67,3 +67,7 @@ danr4 asks:
 It's become second nature to Ctrl+T and 'fa' for facebook, 'news' for HackerNews, 'red' for reddit, etc. that I barely notice I'm doing it.
 >
 > I also regularly stay up another hour instead of going to sleep, "to catch up" on things that really don't matter or I can view tomorrow.
+***
+everdev sugges changing the environment:
+> Environment plays a huge and under appreciated role in addiction. Try changing up your physical space: go to a coffee shop, a friend's house, the library, etc. and just observe if the same desires arise.
+> Also, it might help to know that your body is craving the immediate dopamine rush it gets from Facebook or news. The trick is to find something more rewarding and that usually comes from starting as small as possible. Try doing 1 pushup, reading 1 page of a book, taking a 5 min walk, etc. Sometimes these little pattern disruptions can be the spark that lights the fire.
