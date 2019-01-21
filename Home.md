@@ -169,5 +169,13 @@ DoreenMichele likens internet addiction with zoning out in front of the TV:
 <td><a href = "https://news.ycombinator.com/item?id=2506961">Moving to the Bay area from SoCal</a></td>
 </tr>
 
+<tr>
+<td>2014-10-26</td>
+<td>iamanna</td>
+<td>5/27</td>
+<td><a href = "https://news.ycombinator.com/item?id=8510237">Where to Live in San Francisco Bay Area?</a></td>
+</tr>
+
+
 </tbody>
 </thead>
