@@ -9,6 +9,29 @@ jamestimmins [writes](https://news.ycombinator.com/item?id=18943606):
 
 eu90h recommends _Basic Mathematics_ by Serge Lang to be particularly useful for learning basic algebra.
 
+## Real analysis
+
+<table>
+<thead><tr>
+<th>Date</th>
+<th>Asker</th>
+<th>P/C</th>
+<th>Link</th>
+</tr></thead>
+<tbody>
+
+<tr>
+<td>2018-??-??</td>
+<td>pedrodelfino</td>
+<td>215/102</td>
+<td>
+<a href ="https://news.ycombinator.com/item?id=16667099">Resources to learn real analysis?</a>
+</td>
+</tr>
+
+</tbody>
+</table>
+
 ## Statistics and probability theory
 
 <table>
