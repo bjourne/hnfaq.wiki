@@ -26,8 +26,18 @@ This page is for recommended IRC channels.
 </tr>
 </thead>
 <tbody>
+
+<tr>
 <td>freenode</td>
 <td>#gaygeeks</td>
 <td>rmc</td>
+</tr>
+
+<tr>
+<td>freenode</td>
+<td>#haskell</td>
+<td>chongli, jokoon, agumonkey, LukeHoersten</td>
+</tr>
+
 </tbody>
 </table>
