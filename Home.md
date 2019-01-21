@@ -57,6 +57,30 @@ Desktop subscription based: Devexpress Winforms and ASP.net component suite (bes
 
 ## Maths
 
+### Self-studying
+
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Asker</th>
+<th>P/C</th>
+<th>Link</th>
+</tr></thead>
+<tbody>
+
+<tr>
+<td>2019-01-18</td>
+<td>hsikka</td>
+<td>630/223</td>
+<td><a href = "https://news.ycombinator.com/item?id=18939913">How to self-study mathematics from the undergrad through graduate level?</a></td>
+</tr>
+
+</tbody>
+</table>
+
+
+
 ## Software development
 
 ### Books or websites for learning about micro services?
