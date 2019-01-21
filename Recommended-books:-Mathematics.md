@@ -41,6 +41,13 @@ eu90h recommends _Basic Mathematics_ by Serge Lang to be particularly useful for
 <td><a href = "https://news.ycombinator.com/item?id=761872">Proof Based Book on Statistics</a></td>
 </tr>
 
+<tr>
+<td>2018-??-??</td>
+<td>abhikandoi2000</td>
+<td>53/14</td>
+<td><a href = "https://news.ycombinator.com/item?id=18425031">Book which comprehensively covers probability theory?</a></td>
+</tr>
+
 
 
 </tbody>
