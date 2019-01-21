@@ -78,7 +78,7 @@ Rich Hickey is very popular. Several readers link to his tech talks: https://www
 
 btown recommends:
 
-> Turning The Database Inside Out: Martin Kleppmann - https://www.confluent.io/blog/turning-the-database-inside-ou... in both video and blog form. Describes how to think about any software stack as layers of derived caches on top of immutable event logs, effectively proposing a solution to the first of https://martinfowler.com/bliki/TwoHardThings.html . It's certainly changed the way I approach software architecture.
+> Turning The Database Inside Out: Martin Kleppmann - https://www.confluent.io/blog/turning-the-database-inside-out-with-apache-samza/ in both video and blog form. Describes how to think about any software stack as layers of derived caches on top of immutable event logs, effectively proposing a solution to the first of https://martinfowler.com/bliki/TwoHardThings.html . It's certainly changed the way I approach software architecture.
 >
 > Honorable mention: https://www.destroyallsoftware.com/talks/wat
 
