@@ -29,6 +29,16 @@ eu90h recommends _Basic Mathematics_ by Serge Lang to be particularly useful for
 </td>
 </tr>
 
+<tr>
+<td>2010-11-03</td>
+<td>linhir</td>
+<td>70/42</td>
+<td>
+<a href ="https://news.ycombinator.com/item?id=1753029">Learning advanced math</a>
+</td>
+</tr>
+
+
 </tbody>
 </table>
 
