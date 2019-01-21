@@ -70,7 +70,7 @@ Pamar writes:
 <td>Feb 7, 2016</td>
 <td>Pamar</td>
 <td>2/2</td>
-<td>[Ask HN: Resources to quickly grok Microservices (Java, possibly)](https://news.ycombinator.com/item?id=11053311)</td>
+<td><a href="https://news.ycombinator.com/item?id=11053311">Ask HN: Resources to quickly grok Microservices (Java, possibly)</a></td>
 </tr>
 </tbody>
 </table>
