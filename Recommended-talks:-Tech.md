@@ -20,32 +20,37 @@ More tech-talk related questions:
 <table>
 <thead>
 <tr>
+<th>Speaker</th>
 <th>Talk</th>
 <th>Recommended by</th>
 </tr>
 </thead>
 <tbody>
 <tr>
+<td>Gerry Sussman</td>
 <td>
-<a href="https://www.youtube.com/watch?v=O3tVctB_VSU">Gerry Sussman, We Really Don't Know How to Compute</a>
+<a href="https://www.youtube.com/watch?v=O3tVctB_VSU">We Really Don't Know How to Compute</a>
 </td>
 <td>nordsieck</td>
 </tr>
 <tr>
+<td>Bryan Cantrill</td>
 <td>
-<a href = "https://www.youtube.com/watch?v=fE2KDzZaxvE">Bryan Cantrill, Zebras All the Way Down</a>
+<a href = "https://www.youtube.com/watch?v=fE2KDzZaxvE">Zebras All the Way Down</a>
 </td>
 <td>nordsieck</td>
 </tr>
 <tr>
+<td>Jonathan Blow</td>
 <td>
-<a href = "https://www.youtube.com/watch?v=4Ej_3NKA3pk">Jonathan Blow, Deep Work</a>
+<a href = "https://www.youtube.com/watch?v=4Ej_3NKA3pk">Deep Work</a>
 </td>
 <td>nordsieck</td>
 </tr>
 <tr>
+<td>Rich Hickey</td>
 <td>
-<a href = "https://www.infoq.com/presentations/Simple-Made-Easy">Rich Hickey, Simple Made Easy</a>
+<a href = "https://www.infoq.com/presentations/Simple-Made-Easy">Simple Made Easy</a>
 </td>
 <td>nordsieck</td>
 </tr>
