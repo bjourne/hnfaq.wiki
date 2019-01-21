@@ -47,7 +47,7 @@ Use this category when no other fits.
 <thead><tr>
 <th>Date</th>
 <th>Asker</th>
-<th>Points/Comments</th>
+<th>P/C</th>
 <th>Link</th>
 </tr></thead>
 <tbody>
