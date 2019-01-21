@@ -51,6 +51,15 @@ eu90h recommends _Basic Mathematics_ by Serge Lang to be particularly useful for
 
 ## Software development
 
+### Books or websites for learning about micro services?
+Pamar writes:
+
+> I would like to get up to speed quickly with Microservice architectures. I am not expected to actual build stuff directly, but I will soon need to discuss (functional) requirements for a project that will be implemented using Java Microservices, and having a technical background I would like to be able to at least understand the lingo and be aware of any drawbacks or critical elements of the architecture.
+> 
+> Can anybody suggest a book or website(s) that could help me getting acquainted with this? More in-depth resources could also be useful, later, but now I really need a crash-course on the subject.
+
+<table><tr><td>test</td></table>
+
 ### How many developers should you have before you switch to micro services?
 
 [drbojingle](https://news.ycombinator.com/user?id=drbojingle) [writes](https://news.ycombinator.com/item?id=18960128):
