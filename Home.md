@@ -133,3 +133,23 @@ DoreenMichele likens internet addiction with zoning out in front of the TV:
 ### Climate change
 
 ### Immigration and emigration
+
+#### Moving to the Bay area
+
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Asker</th>
+<th>P/C</th>
+<th>Link</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>2019-01-20</td>
+<td>christopher8827</td>
+<td>4/7</td>
+<td><a href = "https://news.ycombinator.com/item?id=18953734">What should I prepare for before moving to the Bay Area?</a></td>
+</tr>
+</tbody>
+</thead>
