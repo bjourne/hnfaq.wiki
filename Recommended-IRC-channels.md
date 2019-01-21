@@ -1,1 +1,18 @@
 This page is for recommended IRC channels.
+
+<table>
+<thead><tr>
+<th>Date</th>
+<th>Asker</th>
+<th>P/C</th>
+<th>Link</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>2014-02-01</td>
+<td>dakrisht</td>
+<td>125/93</td>
+<td><a href = "https://news.ycombinator.com/item?id=7161236">Best IRC channels?</a></td>
+</tr>
+</tbody>
+</table>
