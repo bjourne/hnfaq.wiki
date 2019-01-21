@@ -9,7 +9,6 @@ See the following pages:
 * [[Recommended books: Mathematics]]
 * [[Recommended books: Technical]]
 
-
 ## Business & Economy
 
 ### What software do you actually pay for? (2019)
@@ -221,3 +220,7 @@ DoreenMichele likens internet addiction with zoning out in front of the TV:
 > Years ago, studies showed that people who worked physically hard jobs spent many hours zoning out in front of the TV. They were too exhausted to do anything else.
 > I think pointless browsing online has largely taken the place of zoning out in front of the TV. I am bad about it when I'm sick and exhausted.
 > So, for starters, work on your general health so you aren't so tired all the time. Second, find more satisfying means to meet your needs.
+
+## Society
+
+### Immigration and Emigration
