@@ -77,3 +77,9 @@ anyonecancode also focuses on environmental factors rather than willpower:
 > Seconding all the call outs about focusing on changing environment rather than relying on will power. In general, I think people have a tendency to expect to much on simply "willing" themselves into doing something, then feel guilty when it doesn't work, which erodes the willpower they stared out with -- recurse down to giving up.
 
 hairofadog [suggests](https://news.ycombinator.com/item?id=18954121) deleting ones Facebook account and blocking certain sites in /etc/hosts. He or she also uses content blockers.
+
+DoreenMichele likens internet addiction with zoning out in front of the TV:
+
+> Years ago, studies showed that people who worked physically hard jobs spent many hours zoning out in front of the TV. They were too exhausted to do anything else.
+> I think pointless browsing online has largely taken the place of zoning out in front of the TV. I am bad about it when I'm sick and exhausted.
+> So, for starters, work on your general health so you aren't so tired all the time. Second, find more satisfying means to meet your needs.
