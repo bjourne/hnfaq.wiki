@@ -57,6 +57,18 @@ Use this category when no other fits.
 <td>80/62</td>
 <td><a href="https://news.ycombinator.com/item?id=16241500">What books have most influenced the way you see the world?</a></td>
 </tr>
+<tr>
+<td>???, 2018</td>
+<td>lando2319</td>
+<td>214/180</td>
+<td><a href="https://news.ycombinator.com/item?id=17168136">What's one book that changed your life?</a></td>
+</tr>
+<tr>
+<td>???, 2018</td>
+<td>StriverGuy</td>
+<td>134/89</td>
+<td><a href="https://news.ycombinator.com/item?id=17909694">What are your favorite non-fiction books of all time?</a></td>
+</tr>
 </tbody>
 </table>
 
