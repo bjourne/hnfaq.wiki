@@ -75,6 +75,12 @@ Use this category when no other fits.
 <td>259/220</td>
 <td><a href="https://news.ycombinator.com/item?id=17980964">What was the one book that you read and it actually changed your life?</a></td>
 </tr>
+<tr>
+<td>???, 2018</td>
+<td>jestinjoy1</td>
+<td>842/338</td>
+<td><a href="https://news.ycombinator.com/item?id=18743465">Favorite nonfiction books of 2018?</a></td>
+</tr>
 </tbody>
 </table>
 
