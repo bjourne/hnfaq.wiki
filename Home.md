@@ -1,25 +1,29 @@
-# Hacker News Frequently Asked Questions
-
 This wiki is for questions that gets asked over and over again. This is not a definite FAQ, just stuff...
 
-## Recommendations
+# Recommendations
 This category is for recommendations of books, podcasts, talks, etc.
 
-### Books
+## Books
 * [[Recommended books: General]]
 * [[Recommended books: Machine learning and AI]]
 * [[Recommended books: Mathematics]]
 * [[Recommended books: Technical]]
 
-### Talks and speeches
+## Talks and speeches
 * [[Recommended talks: Tech]]
 
-### Miscellaneous
+## Miscellaneous
 * [[Recommended IRC channels]]
 
-## Business & Economy
+# Business & Professional life
 
-### Salary negotiation
+## Salaries and compensation
+
+### Negotiation
+
+### Salaries in regions, countries and companies
+
+## Selling and buying software
 
 ### What software do you actually pay for? (2019)
 burtonator [writes](https://news.ycombinator.com/item?id=18943777):
@@ -55,9 +59,9 @@ Desktop subscription based: Devexpress Winforms and ASP.net component suite (bes
 >
 > Both of these combined cost me about €1,000 a year. Well worth it too as they make my software far superior to all the competition that use free components.
 
-## Maths
+# Maths
 
-### Self-studying
+## Self-studying
 
 <table>
 <thead>
@@ -105,9 +109,9 @@ Desktop subscription based: Devexpress Winforms and ASP.net component suite (bes
 
 
 
-## Software development
+# Software development
 
-### Books or websites for learning about micro services?
+## Books or websites for learning about micro services?
 Pamar writes:
 
 > I would like to get up to speed quickly with Microservice architectures. I am not expected to actual build stuff directly, but I will soon need to discuss (functional) requirements for a project that will be implemented using Java Microservices, and having a technical background I would like to be able to at least understand the lingo and be aware of any drawbacks or critical elements of the architecture.
@@ -131,7 +135,7 @@ Pamar writes:
 </tbody>
 </table>
 
-### How many developers should you have before you switch to micro services?
+## How many developers should you have before you switch to micro services?
 
 [drbojingle](https://news.ycombinator.com/user?id=drbojingle) [writes](https://news.ycombinator.com/item?id=18960128):
 >  I've been under the assumption (and feel free to correct me) that microservices are primarily for team scaling. Yet whenever I look around the internet I fail to find good data showing me the size of a team when they switched to microservices vs how successful/how much they liked it or w/e.
@@ -150,12 +154,9 @@ More questions about scaling and micro services:
 
 It depends.
 
-### What is your favourite tech talk? (2018)
+# Psychology & Relationships
 
-
-## Psychology & Relationships
-
-### How to deal with internet addiction?
+## How to deal with internet addiction?
 danr4 [asks](https://news.ycombinator.com/item?id=18953356):
 > I find it hard to keep off from mindlessly browsing the web because I'm so dependent on it as a web developer.
 It's become second nature to Ctrl+T and 'fa' for facebook, 'news' for HackerNews, 'red' for reddit, etc. that I barely notice I'm doing it.
@@ -178,13 +179,13 @@ DoreenMichele likens internet addiction with zoning out in front of the TV:
 > I think pointless browsing online has largely taken the place of zoning out in front of the TV. I am bad about it when I'm sick and exhausted.
 > So, for starters, work on your general health so you aren't so tired all the time. Second, find more satisfying means to meet your needs.
 
-## Society
+# Society
 
-### Climate change
+## Climate change
 
-### Immigration and emigration
+## Immigration and emigration
 
-#### Moving to and living in the Bay area
+### Moving to and living in the Bay area
 
 <table>
 <thead>
