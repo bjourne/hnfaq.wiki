@@ -38,6 +38,29 @@ Desktop subscription based: Devexpress Winforms and ASP.net component suite (bes
 >
 > Both of these combined cost me about €1,000 a year. Well worth it too as they make my software far superior to all the competition that use free components.
 
+## General recommendations
+Use this category when no other fits.
+
+### What books have most influenced the way you see the world?
+
+<table>
+<thead><tr>
+<th>Date</th>
+<th>Asker</th>
+<th>Points/Comments</th>
+<th>Link</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Jan 21, 2018</td>
+<td>samcgraw</td>
+<td>80/62</td>
+<td><a href="https://news.ycombinator.com/item?id=16241500">What books have most influenced the way you see the world?</a></td>
+</tr>
+</tbody>
+</table>
+
+
 ## Maths
 
 ### What are the best textbooks for high school level math? (2019)
