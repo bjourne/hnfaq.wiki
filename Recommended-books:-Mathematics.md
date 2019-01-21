@@ -34,6 +34,13 @@ eu90h recommends _Basic Mathematics_ by Serge Lang to be particularly useful for
 <td><a href = "https://news.ycombinator.com/item?id=10056789">Good book about statistics and probability?</a></td>
 </tr>
 
+<tr>
+<td>2009-08-13</td>
+<td>unignorant</td>
+<td>4/3</td>
+<td><a href = "https://news.ycombinator.com/item?id=761872">Proof Based Book on Statistics</a></td>
+</tr>
+
 
 
 </tbody>
