@@ -4,7 +4,10 @@ This wiki is for questions that gets asked over and over again.
 
 ## Book recommendations
 See the following pages:
-[[what ever]]
+* [[Recommended books: General]]
+* [[Recommended books: Mathematics]]
+* [[Recommended books: Technical]]
+
 
 ## Business & Economy
 
