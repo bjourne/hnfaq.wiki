@@ -5,6 +5,7 @@ This wiki is for questions that gets asked over and over again.
 ## Book recommendations
 See the following pages:
 * [[Recommended books: General]]
+* [[Recommended books: Machine learning and AI]]
 * [[Recommended books: Mathematics]]
 * [[Recommended books: Technical]]
 
