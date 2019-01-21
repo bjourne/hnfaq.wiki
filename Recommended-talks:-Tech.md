@@ -6,7 +6,25 @@ ratpik [asks](https://news.ycombinator.com/item?id=16838460):
 
 More tech-talk related questions: 
 
-* 2019 [What tech talk does everyone need to see?](https://news.ycombinator.com/item?id=18837550)
+<table>
+<thead><tr>
+<th>Date</th>
+<th>Asker</th>
+<th>P/C</th>
+<th>Link</th>
+</tr></thead>
+<tbody>
+
+<tr>
+<td>2019</td>
+<td>???</td>
+<td>?/?</td>
+<td><a href = "https://news.ycombinator.com/item?id=18837550">What tech talk does everyone need to see?</a></td>
+</tr>
+
+</tbody>
+</table>
+
 * 2018 [What are some of the best technical talks you've heard?](https://news.ycombinator.com/item?id=18217762)
 * 2018 [What's your favorite tech talk?](https://news.ycombinator.com/item?id=16482650)
 * 2017 [What's your favorite tech talk from 2017?](https://news.ycombinator.com/item?id=15926973)
