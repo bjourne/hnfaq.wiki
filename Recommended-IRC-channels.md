@@ -31,8 +31,14 @@ This page is for recommended IRC channels.
 
 <tr>
 <td>freenode</td>
+<td>#bash</td>
+<td>john2x</td>
+</tr>
+
+<tr>
+<td>freenode</td>
 <td>#clojure</td>
-<td>elwell</td>
+<td>elwell, john2x, uniclaude</td>
 </tr>
 
 
@@ -46,6 +52,18 @@ This page is for recommended IRC channels.
 <td>freenode</td>
 <td>#haskell</td>
 <td>chongli, jokoon, agumonkey, LukeHoersten</td>
+</tr>
+
+<tr>
+<td>freenode</td>
+<td>#nimrod</td>
+<td>girvo</td>
+</tr>
+
+<tr>
+<td>freenode</td>
+<td>#wikipedia-en</td>
+<td>yuvipanda</td>
 </tr>
 
 </tbody>
