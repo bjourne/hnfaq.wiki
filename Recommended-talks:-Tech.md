@@ -81,20 +81,23 @@ More tech-talk related questions:
 <a href = "https://www.destroyallsoftware.com/talks/wat">Wat</a>
 </td>
 <td>btown</td>
+</tr>
+<tr>
+<td>??</td>
+<td>
+<a href = "https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript">The Birth & Death of JavaScript</a>
+</td>
+<td>rdoherty</td>
+</tr>
+<tr>
+<td>Harold Thrimbleby</td>
+<td>
+<a href = "https://www.youtube.com/watch?v=_XJbwN6EZ4I">Designing IT to Make Healthcare Safer</a>
+</td>
+<td>Rumperuu</td>
+</tr>
 </tbody>
 </table>
-
-btown recommends:
-
-> Turning The Database Inside Out: Martin Kleppmann - https://www.confluent.io/blog/turning-the-database-inside-out-with-apache-samza/ in both video and blog form. Describes how to think about any software stack as layers of derived caches on top of immutable event logs, effectively proposing a solution to the first of https://martinfowler.com/bliki/TwoHardThings.html . It's certainly changed the way I approach software architecture.
->
-> Honorable mention: https://www.destroyallsoftware.com/talks/wat
-
-Rich Hickey is very popular. Several readers link to his tech talks: https://www.youtube.com/watch?v=rI8tNMsozo0, https://changelog.com/posts/rich-hickeys-greatest-hits, https://github.com/tallesl/Rich-Hickey-fanclub, ...
-
-rdoherty a talk about JavaScript:
-
-> The Birth & Death of JavaScript https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript
 
 Rumperuu's recommendations:
 
@@ -104,3 +107,8 @@ It might not sound like much from the title, but it's really worth a watch. Thri
 > These two are also really good: Steve Rambam, “You've Lost Privacy, Now They're Taking Anonymity” (2014): https://www.youtube.com/watch?v=dNZrq2iK87k Lepht Anonym, “Cybernetics for the Masses” (2010): https://www.youtube.com/watch?v=APOAmxFEMkQ
 > 
 > And this one always makes me chuckle: Bryan Lunduke, “Linux is Freaking Weird” (2016): https://www.youtube.com/watch?v=xPbAXKMCDkY
+
+
+Rich Hickey is very popular. Several readers link to his tech talks: https://www.youtube.com/watch?v=rI8tNMsozo0, https://changelog.com/posts/rich-hickeys-greatest-hits, https://github.com/tallesl/Rich-Hickey-fanclub, ...
+
+
