@@ -31,6 +31,13 @@ This page is for recommended IRC channels.
 
 <tr>
 <td>freenode</td>
+<td>#clojure</td>
+<td>elwell</td>
+</tr>
+
+
+<tr>
+<td>freenode</td>
 <td>#gaygeeks</td>
 <td>rmc</td>
 </tr>
