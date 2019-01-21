@@ -2,7 +2,19 @@
 
 This wiki is for questions that gets asked over and over again.
 
-## How many developers should you have before you switch to micro services?
+## Maths
+
+### What are the best textbooks for high school level math?
+
+jamestimmins [writes](https://news.ycombinator.com/item?id=18943606):
+
+> I'm curious if anyone is aware of good textbooks for self learning high school maths, algebra two specifically. Khan Academy is good but I particularly like going through physical books.
+>
+> Most textbooks seem focused on teaching for a test with lots of cruft. I want good examples/descriptions that teach an intuitive understanding of concepts, plus a lot of practice problems.
+
+## Software development
+
+### How many developers should you have before you switch to micro services?
 
 [drbojingle](https://news.ycombinator.com/user?id=drbojingle) [writes](https://news.ycombinator.com/item?id=18960128):
 >  I've been under the assumption (and feel free to correct me) that microservices are primarily for team scaling. Yet whenever I look around the internet I fail to find good data showing me the size of a team when they switched to microservices vs how successful/how much they liked it or w/e.
