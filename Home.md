@@ -62,7 +62,7 @@ It depends.
 ## Psychology & Relationships
 
 ### How to deal with internet addiction?
-danr4 asks:
+danr4 [asks](https://news.ycombinator.com/item?id=18953356):
 > I find it hard to keep off from mindlessly browsing the web because I'm so dependent on it as a web developer.
 It's become second nature to Ctrl+T and 'fa' for facebook, 'news' for HackerNews, 'red' for reddit, etc. that I barely notice I'm doing it.
 >
