@@ -64,7 +64,12 @@ ratpik [asks](https://news.ycombinator.com/item?id=16838460):
 
 > Could be related to software engineering or any other field that is enabled via technology.
 
-More tech-talk related questions: [Ask HN: What are some of the best technical talks you've heard? (2018)](https://news.ycombinator.com/item?id=18217762), [What's your favorite tech talk? (2018)](https://news.ycombinator.com/item?id=16482650)
+More tech-talk related questions: 
+
+* 2018 [What are some of the best technical talks you've heard?](https://news.ycombinator.com/item?id=18217762)
+* 2018 [What's your favorite tech talk?](https://news.ycombinator.com/item?id=16482650)
+* 2017 [What's your favorite tech talk from 2017?](https://news.ycombinator.com/item?id=15926973)
+* 2016 [What's your favorite tech talk?](https://news.ycombinator.com/item?id=12637239)
 
 ***
 nordsieck lists:
