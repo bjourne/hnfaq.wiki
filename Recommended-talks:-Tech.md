@@ -37,15 +37,24 @@ More tech-talk related questions:
 </td>
 <td>nordsieck</td>
 </tr>
+<tr>
+<td>
+<a href = "https://www.youtube.com/watch?v=4Ej_3NKA3pk">Jonathan Blow, Deep Work</a>
+</td>
+<td>nordsieck</td>
+</tr>
+<tr>
+<td>
+<a href = "https://www.infoq.com/presentations/Simple-Made-Easy">Rich Hickey, Simple Made Easy</a>
+</td>
+<td>nordsieck</td>
+</tr>
 </tbody>
 </table>
 
 nordsieck lists:
 
 > 
-> 
-> Jonathan Blow on Deep Work: Jonathan Blow - https://www.youtube.com/watch?v=4Ej_3NKA3pk
-> Simple Made Easy: Rich Hickey - https://www.infoq.com/presentations/Simple-Made-Easy
 > Effective Programs - 10 Years of Clojure: Rich Hickey - https://www.youtube.com/watch?v=2V1FtfBDsLU&t=845s
 > The Last Thing D Needs: Scott Meyers - https://www.youtube.com/watch?v=KAWA1DuvCnQ
 
