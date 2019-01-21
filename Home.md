@@ -86,7 +86,14 @@ rdoherty a talk about JavaScript:
 
 > The Birth & Death of JavaScript https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript
 
+Rumperuu's recommendations:
 
+> Prof. Harold Thrimbleby, “Designing IT to Make Healthcare Safer” (2014): https://www.youtube.com/watch?v=_XJbwN6EZ4I
+It might not sound like much from the title, but it's really worth a watch. Thrimbleby talks about UX (captivatingly, even though I'm not usually particularly interested in it) and the many, many bad examples within healthcare tech that leads, directly, to people dying—such as his mother. He also has some really interesting points about tires at one point. I'm not sure if I'm selling it.
+> 
+> These two are also really good: Steve Rambam, “You've Lost Privacy, Now They're Taking Anonymity” (2014): https://www.youtube.com/watch?v=dNZrq2iK87k Lepht Anonym, “Cybernetics for the Masses” (2010): https://www.youtube.com/watch?v=APOAmxFEMkQ
+> 
+> And this one always makes me chuckle: Bryan Lunduke, “Linux is Freaking Weird” (2016): https://www.youtube.com/watch?v=xPbAXKMCDkY
 
 
 ## Psychology & Relationships
