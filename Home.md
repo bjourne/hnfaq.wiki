@@ -58,7 +58,22 @@ Pamar writes:
 > 
 > Can anybody suggest a book or website(s) that could help me getting acquainted with this? More in-depth resources could also be useful, later, but now I really need a crash-course on the subject.
 
-<table><thead><tr><th>Date</th><th>Asker</th><th>Points/Comments</th><tr></thead><tbody><tr><td>test</td></tr></tbody></table>
+<table>
+<thead><tr>
+<th>Date</th>
+<th>Asker</th>
+<th>Points/Comments</th>
+<th>Link</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Feb 7, 2016</td>
+<td>Pamar</td>
+<td>2/2</td>
+<td>[Ask HN: Resources to quickly grok Microservices (Java, possibly)](https://news.ycombinator.com/item?id=11053311)</td>
+</tr>
+</tbody>
+</table>
 
 ### How many developers should you have before you switch to micro services?
 
