@@ -27,7 +27,7 @@ More tech-talk related questions:
 <tbody>
 <tr>
 <td>
-[Gerry Sussman, We Really Don't Know How to Compute](https://www.youtube.com/watch?v=O3tVctB_VSU)
+<a href="https://www.youtube.com/watch?v=O3tVctB_VSU">Gerry Sussman, We Really Don't Know How to Compute</a>
 </td>
 <td>nordsieck</td>
 </tr>
