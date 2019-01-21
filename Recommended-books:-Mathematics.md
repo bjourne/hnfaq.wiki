@@ -27,7 +27,15 @@ eu90h recommends _Basic Mathematics_ by Serge Lang to be particularly useful for
 <td><a href = "https://news.ycombinator.com/item?id=17474646">What are your favorite statistics and probability textbooks?</a></td>
 </tr>
 
+<tr>
+<td>2015-08-13</td>
+<td>lpman</td>
+<td>24/12</td>
+<td><a href = "https://news.ycombinator.com/item?id=10056789">Good book about statistics and probability?</a></td>
 </tr>
+
+
+
 </tbody>
 </table>
 
