@@ -16,3 +16,18 @@ This page is for recommended IRC channels.
 </tr>
 </tbody>
 </table>
+***
+<table>
+<thead>
+<tr>
+<th>Network</th>
+<th>Channel</th>
+<th>Recommended by</th>
+</tr>
+</thead>
+<tbody>
+<td>freenode</td>
+<td>#gaygeeks</td>
+<td>rmc</td>
+</tbody>
+</table>
