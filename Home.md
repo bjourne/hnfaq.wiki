@@ -2,7 +2,10 @@
 
 This wiki is for questions that gets asked over and over again.
 
-## Book recommendations
+## Recommendations
+This category is for recommendations of books, podcasts, talks, etc.
+
+### Books
 See the following pages:
 * [[Recommended books: General]]
 * [[Recommended books: Machine learning and AI]]
