@@ -52,7 +52,7 @@ More tech-talk related questions:
 <td>
 <a href = "https://www.infoq.com/presentations/Simple-Made-Easy">Simple Made Easy</a>
 </td>
-<td>nordsieck</td>
+<td>nordsieck, qwickers, jawache</td>
 </tr>
 <tr>
 <td>Rich Hickey</td>
