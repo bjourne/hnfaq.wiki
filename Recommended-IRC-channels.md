@@ -16,7 +16,9 @@ This page is for recommended IRC channels.
 </tr>
 </tbody>
 </table>
+
 ***
+
 <table>
 <thead>
 <tr>
