@@ -2,10 +2,20 @@
 
 This wiki is for questions that gets asked over and over again.
 
+## Business & Economy
+
+### What software do you actually pay for?
+burtonator [writes](https://news.ycombinator.com/item?id=18943777):
+
+> This community is interesting and we all use a bunch of Open Source and free software but I'm curious to see what apps you actually pay for.
+
+stevenaleach writes:
+
+> It's been more than a decade since I paid for any software, Mathlab for Linux. It was a requirement for a class I was taking - Ironically, I never did have to use it. Octave proved more than adequate. Before that... well... I think the only other software I ever paid for was a shareware game (Commander Keen) when I was a kid in the early 90's.
+
 ## Maths
 
 ### What are the best textbooks for high school level math?
-
 jamestimmins [writes](https://news.ycombinator.com/item?id=18943606):
 
 > I'm curious if anyone is aware of good textbooks for self learning high school maths, algebra two specifically. Khan Academy is good but I particularly like going through physical books.
