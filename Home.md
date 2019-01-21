@@ -71,7 +71,9 @@ It's become second nature to Ctrl+T and 'fa' for facebook, 'news' for HackerNews
 everdev sugges changing the environment:
 > Environment plays a huge and under appreciated role in addiction. Try changing up your physical space: go to a coffee shop, a friend's house, the library, etc. and just observe if the same desires arise.
 > Also, it might help to know that your body is craving the immediate dopamine rush it gets from Facebook or news. The trick is to find something more rewarding and that usually comes from starting as small as possible. Try doing 1 pushup, reading 1 page of a book, taking a 5 min walk, etc. Sometimes these little pattern disruptions can be the spark that lights the fire.
+
 anyonecancode also focuses on environmental factors rather than willpower:
+
 > Seconding all the call outs about focusing on changing environment rather than relying on will power. In general, I think people have a tendency to expect to much on simply "willing" themselves into doing something, then feel guilty when it doesn't work, which erodes the willpower they stared out with -- recurse down to giving up.
 
 hairofadog [suggests](https://news.ycombinator.com/item?id=18954121) deleting ones Facebook account and blocking certain sites in /etc/hosts. He or she also uses content blockers.
