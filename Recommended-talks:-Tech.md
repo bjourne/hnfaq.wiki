@@ -22,6 +22,15 @@ More tech-talk related questions:
 <td><a href = "https://news.ycombinator.com/item?id=18837550">What tech talk does everyone need to see?</a></td>
 </tr>
 
+<tr>
+<td>2014</td>
+<td>porker</td>
+<td>20/9</td>
+<td>
+<a href = "https://news.ycombinator.com/item?id=7421948">What's the best technical talk you've heard?</a>
+</td>
+</tr>
+
 </tbody>
 </table>
 
@@ -30,7 +39,6 @@ More tech-talk related questions:
 * 2017 [What's your favorite tech talk from 2017?](https://news.ycombinator.com/item?id=15926973)
 * 2016 [What's your favorite tech talk?](https://news.ycombinator.com/item?id=12637239)
 * 2016 [Ask HN: Best (Tech) talks from 2015](https://news.ycombinator.com/item?id=10943781)
-* 2014 [What's the best technical talk you've heard?](https://news.ycombinator.com/item?id=7421948)
 * 2013 [What's the best technical talk you've heard?](https://news.ycombinator.com/item?id=5511466)
 
 ***
