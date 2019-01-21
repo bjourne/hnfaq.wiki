@@ -145,11 +145,20 @@ DoreenMichele likens internet addiction with zoning out in front of the TV:
 <th>Link</th>
 </tr></thead>
 <tbody>
+
 <tr>
 <td>2019-01-20</td>
 <td>christopher8827</td>
 <td>4/7</td>
 <td><a href = "https://news.ycombinator.com/item?id=18953734">What should I prepare for before moving to the Bay Area?</a></td>
 </tr>
+
+<tr>
+<td>2019-01-01</td>
+<td>fjames</td>
+<td>18/16</td>
+<td><a href = "https://news.ycombinator.com/item?id=18796671">Is moving to SV/SF Bay Area still worth it?</a></td>
+</tr>
+
 </tbody>
 </thead>
