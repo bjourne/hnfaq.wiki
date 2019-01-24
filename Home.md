@@ -163,11 +163,25 @@ It depends.
 <th>Link</th>
 </tr></thead>
 <tbody>
+
 <tr>
 <td>2019-01-24</td>
 <td>6/4</td>
 <td><a href = "https://news.ycombinator.com/item?id=18988994">How to learn to write a compiler and interpreter?</a></td>
 </tr>
+
+<tr>
+<td>2017-09-04</td>
+<td>239/84</td>
+<td><a href = "https://news.ycombinator.com/item?id=15171238">Resources for building a programming language?</a></td>
+</tr>
+
+<tr>
+<td>2018-??-??</td>
+<td>213/98</td>
+<td><a href = "https://news.ycombinator.com/item?id=17965917">What's a starting point for learning how to write programming languages?</a></td>
+</tr>
+
 </tbody>
 </table>
 
