@@ -1,5 +1,7 @@
 This wiki is for questions that gets asked over and over again. This is not a definite FAQ, just stuff...
 
+[[How do you write a programming language?]]
+
 # Recommendations
 This category is for recommendations of books, podcasts, talks, etc.
 
