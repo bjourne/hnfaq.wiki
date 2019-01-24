@@ -194,6 +194,14 @@ This list is supposed to be sorted by speaker's first name.
 <td>rdoherty</td>
 </tr>
 
+<tr>
+<td>??</td>
+<td>
+<a href = "https://www.youtube.com/watch?v=HyzD8pNlpwI">The Ultimate Game Boy Talk (33c3)</a>
+</td>
+<td><a href = "https://news.ycombinator.com/item?id=15929227">indecisions_2017</a>, npgatech</td>
+</tr>
+
 </tbody>
 </table>
 
