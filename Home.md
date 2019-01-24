@@ -182,6 +182,25 @@ It depends.
 <td><a href = "https://news.ycombinator.com/item?id=17965917">What's a starting point for learning how to write programming languages?</a></td>
 </tr>
 
+<tr>
+<td>2018-??-??</td>
+<td>6/7</td>
+<td><a href = "https://news.ycombinator.com/item?id=17005016">What's a starting point for learning how to write programming languages?</a></td>
+</tr>
+
+<tr>
+<td>2017-07-07</td>
+<td>44/25</td>
+<td><a href = "https://news.ycombinator.com/item?id=14721469">Resources for learning to write compilers?</a></td>
+</tr>
+
+<tr>
+<td>2016-05-02</td>
+<td>14/13</td>
+<td><a href = "https://news.ycombinator.com/item?id=11616404">What's the process of writing a new programming language?</a></td>
+</tr>
+
+
 </tbody>
 </table>
 
