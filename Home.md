@@ -59,6 +59,42 @@ Desktop subscription based: Devexpress Winforms and ASP.net component suite (bes
 >
 > Both of these combined cost me about €1,000 a year. Well worth it too as they make my software far superior to all the competition that use free components.
 
+# Lifestyle & Recreation
+
+## Reducing caffeine consumption
+
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>P/C</th>
+<th>Link</th>
+</tr></thead>
+<tbody>
+
+<tr>
+<td>2019-01-23</td>
+<td>44/50</td>
+<td><a href = "https://news.ycombinator.com/item?id=18975149">How do I stop caffeine intake without losing productivity?</a></td>
+</tr>
+
+<tr>
+<td>2019-01-16</td>
+<td>1/3</td>
+<td><a href = "https://news.ycombinator.com/item?id=18920379">Stop drinking coffee</a></td>
+</tr>
+
+<tr>
+<td>2018-??-??</td>
+<td>24/22</td>
+<td><a href = "https://news.ycombinator.com/item?id=16611596">How did your life change after you kicked Caffeine?</a></td>
+</tr>
+
+
+
+</tbody>
+</table>
+
 # Maths
 
 ## Self-studying
