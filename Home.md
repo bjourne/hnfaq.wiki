@@ -154,6 +154,22 @@ More questions about scaling and micro services:
 
 It depends.
 
+## How do you learn how to write a programming language?
+
+<table>
+<thead><tr>
+<th>Date</th>
+<th>P/C</th>
+<th>Link</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>2019-01-24</td>
+<td>6/4</td>
+<td><a href = "https://news.ycombinator.com/item?id=18988994">How to learn to write a compiler and interpreter?</a></td>
+</tr>
+</tbody>
+
 # Psychology & Relationships
 
 ## How to deal with internet addiction?
