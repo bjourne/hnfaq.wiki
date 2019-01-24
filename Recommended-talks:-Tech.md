@@ -49,11 +49,20 @@ More tech-talk related questions:
 </td>
 </tr>
 
+<tr>
+<td>2018</td>
+<td>?</td>
+<td>?/?</td>
+<td>
+<a href = "https://news.ycombinator.com/item?id=15926973">What's your favorite tech talk from 2017?</a>
+</td>
+</tr>
+
+
 
 </tbody>
 </table>
 
-* 2017 [What's your favorite tech talk from 2017?](https://news.ycombinator.com/item?id=15926973)
 * 2016 [What's your favorite tech talk?](https://news.ycombinator.com/item?id=12637239)
 * 2016 [Ask HN: Best (Tech) talks from 2015](https://news.ycombinator.com/item?id=10943781)
 * 2013 [What's the best technical talk you've heard?](https://news.ycombinator.com/item?id=5511466)
