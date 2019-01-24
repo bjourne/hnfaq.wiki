@@ -146,6 +146,15 @@ This list is supposed to be sorted by speaker's first name.
 <tr/>
 
 <tr>
+<td>Matt Mights</td>
+<td>
+<a href = "https://www.youtube.com/watch?v=MdmQUlD7P40">Winning the War on Error: Solving the Halting Problem and Curing Cancer</a>
+</td>
+<td><a href = "https://news.ycombinator.com/item?id=15927497">dpeck</a>, sriram_malhar, yesenadam</td>
+<tr/>
+
+
+<tr>
 <td>Rich Hickey</td>
 <td>
 <a href = "https://www.infoq.com/presentations/Simple-Made-Easy">Simple Made Easy</a>
