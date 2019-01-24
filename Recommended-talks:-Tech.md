@@ -60,6 +60,8 @@ More tech-talk related questions:
 
 ***
 
+This list is supposed to be sorted by speaker's first name.
+
 <table>
 <thead>
 <tr>
@@ -69,13 +71,7 @@ More tech-talk related questions:
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>Gerry Sussman</td>
-<td>
-<a href="https://www.youtube.com/watch?v=O3tVctB_VSU">We Really Don't Know How to Compute</a>
-</td>
-<td>nordsieck</td>
-</tr>
+
 <tr>
 <td>Bryan Cantrill</td>
 <td>
@@ -83,41 +79,7 @@ More tech-talk related questions:
 </td>
 <td>nordsieck</td>
 </tr>
-<tr>
-<td>Jonathan Blow</td>
-<td>
-<a href = "https://www.youtube.com/watch?v=4Ej_3NKA3pk">Deep Work</a>
-</td>
-<td>nordsieck</td>
-</tr>
-<tr>
-<td>Rich Hickey</td>
-<td>
-<a href = "https://www.infoq.com/presentations/Simple-Made-Easy">Simple Made Easy</a>
-</td>
-<td>nordsieck, qwickers, jawache</td>
-</tr>
-<tr>
-<td>Rich Hickey</td>
-<td>
-<a href = "https://www.youtube.com/watch?v=2V1FtfBDsLU&t=845s">Effective Programs - 10 Years of Clojure</a>
-</td>
-<td>nordsieck</td>
-</tr>
-<tr>
-<td>Scott Meyers</td>
-<td>
-<a href = "https://www.youtube.com/watch?v=KAWA1DuvCnQ">The Last Thing D Needs</a>
-</td>
-<td>nordsieck</td>
-</tr>
-<tr>
-<td>Martin Kleppmann</td>
-<td>
-<a href = "https://www.confluent.io/blog/turning-the-database-inside-out-with-apache-samza/">Turning The Database Inside Out</a>
-</td>
-<td>btown</td>
-<tr/>
+
 <tr>
 <td>Gary Bernhardt</td>
 <td>
@@ -125,19 +87,69 @@ More tech-talk related questions:
 </td>
 <td>btown</td>
 </tr>
+
 <tr>
-<td>??</td>
+<td>Gerry Sussman</td>
 <td>
-<a href = "https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript">The Birth & Death of JavaScript</a>
+<a href="https://www.youtube.com/watch?v=O3tVctB_VSU">We Really Don't Know How to Compute</a>
 </td>
-<td>rdoherty</td>
+<td>nordsieck</td>
 </tr>
+
 <tr>
 <td>Harold Thrimbleby</td>
 <td>
 <a href = "https://www.youtube.com/watch?v=_XJbwN6EZ4I">Designing IT to Make Healthcare Safer</a>
 </td>
 <td>Rumperuu</td>
+</tr>
+
+<tr>
+<td>Jonathan Blow</td>
+<td>
+<a href = "https://www.youtube.com/watch?v=4Ej_3NKA3pk">Deep Work</a>
+</td>
+<td>nordsieck</td>
+</tr>
+
+<tr>
+<td>Martin Kleppmann</td>
+<td>
+<a href = "https://www.confluent.io/blog/turning-the-database-inside-out-with-apache-samza/">Turning The Database Inside Out</a>
+</td>
+<td>btown</td>
+<tr/>
+
+<tr>
+<td>Rich Hickey</td>
+<td>
+<a href = "https://www.infoq.com/presentations/Simple-Made-Easy">Simple Made Easy</a>
+</td>
+<td>nordsieck, qwickers, jawache</td>
+</tr>
+
+<tr>
+<td>Rich Hickey</td>
+<td>
+<a href = "https://www.youtube.com/watch?v=2V1FtfBDsLU&t=845s">Effective Programs - 10 Years of Clojure</a>
+</td>
+<td>nordsieck</td>
+</tr>
+
+<tr>
+<td>Scott Meyers</td>
+<td>
+<a href = "https://www.youtube.com/watch?v=KAWA1DuvCnQ">The Last Thing D Needs</a>
+</td>
+<td>nordsieck</td>
+</tr>
+
+<tr>
+<td>??</td>
+<td>
+<a href = "https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript">The Birth & Death of JavaScript</a>
+</td>
+<td>rdoherty</td>
 </tr>
 
 <tr>
