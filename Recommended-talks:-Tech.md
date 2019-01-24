@@ -167,6 +167,10 @@ More tech-talk related questions:
 </tbody>
 </table>
 
-Rich Hickey is very popular. Several readers link to his tech talks: https://www.youtube.com/watch?v=rI8tNMsozo0, https://changelog.com/posts/rich-hickeys-greatest-hits, https://github.com/tallesl/Rich-Hickey-fanclub, ...
+Rich Hickey is very popular. Several readers link to his tech talks: 
+* https://www.youtube.com/watch?v=rI8tNMsozo0
+* https://changelog.com/posts/rich-hickeys-greatest-hits
+* https://github.com/tallesl/Rich-Hickey-fanclub
+* ...
 
 
