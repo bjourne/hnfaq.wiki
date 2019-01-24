@@ -31,11 +31,28 @@ More tech-talk related questions:
 </td>
 </tr>
 
+<tr>
+<td>2018</td>
+<td>?</td>
+<td>?/?</td>
+<td>
+<a href = "https://news.ycombinator.com/item?id=18217762">What are some of the best technical talks you've heard?</a>
+</td>
+</tr>
+
+<tr>
+<td>2018</td>
+<td>?</td>
+<td>?/?</td>
+<td>
+<a href = "https://news.ycombinator.com/item?id=16482650">What's your favorite tech talk?</a>
+</td>
+</tr>
+
+
 </tbody>
 </table>
 
-* 2018 [What are some of the best technical talks you've heard?](https://news.ycombinator.com/item?id=18217762)
-* 2018 [What's your favorite tech talk?](https://news.ycombinator.com/item?id=16482650)
 * 2017 [What's your favorite tech talk from 2017?](https://news.ycombinator.com/item?id=15926973)
 * 2016 [What's your favorite tech talk?](https://news.ycombinator.com/item?id=12637239)
 * 2016 [Ask HN: Best (Tech) talks from 2015](https://news.ycombinator.com/item?id=10943781)
