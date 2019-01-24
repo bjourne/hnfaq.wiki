@@ -169,6 +169,7 @@ It depends.
 <td><a href = "https://news.ycombinator.com/item?id=18988994">How to learn to write a compiler and interpreter?</a></td>
 </tr>
 </tbody>
+</table>
 
 # Psychology & Relationships
 
