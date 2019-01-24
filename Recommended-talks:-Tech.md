@@ -81,6 +81,14 @@ This list is supposed to be sorted by speaker's first name.
 </tr>
 
 <tr>
+<td>Bryan Lunduke</td>
+<td>
+<a href = "https://www.youtube.com/watch?v=xPbAXKMCDkY">Linux is Freaking Weird (2016)</a>
+</td>
+<td>Rumperuu</td>
+</tr>
+
+<tr>
 <td>Gary Bernhardt</td>
 <td>
 <a href = "https://www.destroyallsoftware.com/talks/wat">Wat</a>
@@ -110,6 +118,14 @@ This list is supposed to be sorted by speaker's first name.
 <a href = "https://www.youtube.com/watch?v=4Ej_3NKA3pk">Deep Work</a>
 </td>
 <td>nordsieck</td>
+</tr>
+
+<tr>
+<td>Lepht Anonym</td>
+<td>
+<a href = "https://www.youtube.com/watch?v=APOAmxFEMkQ">Cybernetics for the Masses (2010)</a>
+</td>
+<td>Rumperuu</td>
 </tr>
 
 <tr>
@@ -145,14 +161,6 @@ This list is supposed to be sorted by speaker's first name.
 </tr>
 
 <tr>
-<td>??</td>
-<td>
-<a href = "https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript">The Birth & Death of JavaScript</a>
-</td>
-<td>rdoherty</td>
-</tr>
-
-<tr>
 <td>Steve Rambam</td>
 <td>
 <a href = "https://www.youtube.com/watch?v=dNZrq2iK87k">You've Lost Privacy, Now They're Taking Anonymity (2014)</a>
@@ -161,19 +169,11 @@ This list is supposed to be sorted by speaker's first name.
 </tr>
 
 <tr>
-<td>Lepht Anonym</td>
+<td>??</td>
 <td>
-<a href = "https://www.youtube.com/watch?v=APOAmxFEMkQ">Cybernetics for the Masses (2010)</a>
+<a href = "https://www.destroyallsoftware.com/talks/the-birth-and-death-of-javascript">The Birth & Death of JavaScript</a>
 </td>
-<td>Rumperuu</td>
-</tr>
-
-<tr>
-<td>Bryan Lunduke</td>
-<td>
-<a href = "https://www.youtube.com/watch?v=xPbAXKMCDkY">Linux is Freaking Weird (2016)</a>
-</td>
-<td>Rumperuu</td>
+<td>rdoherty</td>
 </tr>
 
 </tbody>
